@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Local database runtime files (regenerated automatically on startup)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Large raw/cleaned datasets (sample_data.csv IS tracked so clones work immediately)
+data/raw/*.csv
+data/cleaned/*.csv
+!data/sample_data.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

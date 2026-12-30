@@ -1,0 +1,54 @@
+{
+  "model_name": "Random Forest Classifier",
+  "model_file": "noshow_model.joblib",
+  "trained_at_utc": "2026-12-30 16:50:27 UTC",
+  "features": [
+    "age",
+    "lead_days",
+    "scheduled_hour",
+    "prev_appointments",
+    "prev_no_shows",
+    "prior_no_show_rate",
+    "sms_received",
+    "scholarship",
+    "hypertension",
+    "diabetes",
+    "alcoholism",
+    "handicap",
+    "is_same_day",
+    "gender",
+    "appointment_weekday"
+  ],
+  "numeric_features": [
+    "age",
+    "lead_days",
+    "scheduled_hour",
+    "prev_appointments",
+    "prev_no_shows",
+    "prior_no_show_rate"
+  ],
+  "binary_features": [
+    "sms_received",
+    "scholarship",
+    "hypertension",
+    "diabetes",
+    "alcoholism",
+    "handicap",
+    "is_same_day"
+  ],
+  "categorical_features": [
+    "gender",
+    "appointment_weekday"
+  ],
+  "target": "no_show (0 = Attended, 1 = No-Show)",
+  "metrics": {
+    "accuracy": 0.5819,
+    "precision": 0.3064,
+    "recall": 0.8474,
+    "f1_score": 0.45,
+    "roc_auc": 0.7387
+  },
+  "total_records": 110514,
+  "train_records": 88411,
+  "test_records": 22103
+}
